@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stair-Climbing Wheelchair · Bhavya Mamnani</title>
+<meta name="description" content="A tracked wheelchair that climbs stairs backward, designed in SolidWorks and tested in a MuJoCo simulation.">
+<meta property="og:title" content="Stair-Climbing Wheelchair · Bhavya Mamnani">
+<meta property="og:description" content="A tracked wheelchair that climbs stairs backward, designed in SolidWorks and tested in a MuJoCo simulation.">
+<meta property="og:type" content="website">
+<style>
+body{margin:0;background:#f5f2eb}
+a{color:#1f1d1a;text-decoration:none}a:hover{color:#000}
+.paper{background-image:url(assets/paper.png);background-size:320px}
+.tile{position:relative;transition:transform .22s ease}
+.tile img{transition:filter .22s}
+.tile figcaption{position:absolute;left:0;right:0;top:calc(100% - 12px);background:#fdfcf8;border-radius:0 0 12px 12px;padding:14px 18px 16px;opacity:0;visibility:hidden;transition:opacity .22s}
+@media (hover:hover){.tile:hover,.tile:focus-within{transform:scale(1.07);z-index:5;box-shadow:0 0 0 3000px rgba(25,20,12,.42);border-radius:12px}
+.tile:hover figcaption,.tile:focus-within figcaption{opacity:1;visibility:visible}
+.tile:hover img,.tile:focus-within img{border-radius:12px 12px 0 0 !important}}
+@media (hover:none){.tile{height:auto !important}.tile figcaption{position:static;opacity:1;visibility:visible;background:none;padding:8px 2px 4px}.stack{height:auto !important;display:flex !important;flex-direction:column}}
+@media (prefers-reduced-motion:reduce){.tile,.tile img,.tile figcaption{transition:none}}
+.card{transition:box-shadow .2s,border-color .2s}
+.card:hover{box-shadow:0 6px 18px rgba(60,48,28,.13);border-color:#9c917d !important}
+.card:hover h2{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+</style>
+</head>
+<body>
+<div class="paper" style="background-color: #f5f2eb; min-height: 100vh; box-sizing: border-box; color: #1f1d1a; font-family: 'Times New Roman', Times, serif; font-size: 18px; line-height: 1.45; padding: 24px clamp(18px, 2.4vw, 44px) 64px">
+<header style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0 32px; padding-bottom: 8px; border-bottom: 4px double #1f1d1a; font-size: 21px">
+<a href="./" style="padding: 8px 0 3px"><strong>Bhavya Mamnani</strong> <span style="color: #5f5a52">· Hardware Engineer, Autonomy &amp; Physical AI</span></a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 32px">
+<a href="technical.html" aria-current="page" style="padding: 8px 0 3px; border-bottom: 1px solid #1f1d1a">Technical</a>
+<a href="experience.html" style="padding: 8px 0 3px; color: #5f5a52; border-bottom: 1px solid transparent">Experience</a>
+<a href="resume.html" style="padding: 8px 0 3px; color: #5f5a52; border-bottom: 1px solid transparent">Resume</a>
+<a href="footage.html" style="padding: 8px 0 3px; color: #5f5a52; border-bottom: 1px solid transparent">Footage</a>
+<a href="notes.html" style="padding: 8px 0 3px; color: #5f5a52; border-bottom: 1px solid transparent">Notes</a>
+<span style="color: #5f5a52">2 / 6</span>
+</nav>
+</header>
+<main>
+<div style="max-width: 1080px; margin: 44px auto 0">
+<h1 style="margin: 0; font-size: 42px; line-height: 1.15; font-weight: 700">Stair-Climbing Wheelchair</h1>
+<p style="margin: 8px 0 26px; font-size: 20px; color: #5f5a52">Our first design tipped over backward. Turning it around fixed it.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 24px; margin-top: 0px"><figure style="margin: 0"><img src="assets/wheelchair-tips.webp" alt="Simulation of the chair tipping over backward going up forward" style="display: block; box-sizing: border-box; width: 100%; aspect-ratio: 1.65; object-fit: cover; border: 1px solid #cbbfa9; border-radius: 12px"><figcaption style="margin-top: 8px; font-size: 17px; line-height: 1.4; color: #5f5a52"><strong style="color: #1f1d1a">First design, going up forward.</strong> It tips over at the first step.</figcaption></figure>
+<figure style="margin: 0"><img src="assets/wheelchair-climbs.webp" alt="Simulation of the chair climbing all seven steps rear first" style="display: block; box-sizing: border-box; width: 100%; aspect-ratio: 1.65; object-fit: cover; border: 1px solid #cbbfa9; border-radius: 12px"><figcaption style="margin-top: 8px; font-size: 17px; line-height: 1.4; color: #5f5a52"><strong style="color: #1f1d1a">Same chair, going up backward.</strong> It climbs all seven steps.</figcaption></figure>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 18px 32px; margin-top: 28px"><div style="flex: 1 1 180px"><p style="margin: 0; font-size: 16px; color: #5f5a52">My part</p><p style="margin: 2px 0 0">CAD, simulation and controls</p></div>
+<div style="flex: 1 1 180px"><p style="margin: 0; font-size: 16px; color: #5f5a52">Team</p><p style="margin: 2px 0 0">ME139 Group 21, four people</p></div>
+<div style="flex: 1 1 180px"><p style="margin: 0; font-size: 16px; color: #5f5a52">When</p><p style="margin: 2px 0 0">Fall 2026</p></div>
+<div style="flex: 1 1 180px"><p style="margin: 0; font-size: 16px; color: #5f5a52">Tools</p><p style="margin: 2px 0 0">SolidWorks, MuJoCo, Python</p></div>
+</div>
+<section style="margin-top: 48px"><div id="problem" style="display: flex; align-items: center; gap: 16px; margin: 0 0 18px"><h2 style="margin: 0; font-size: 31px; line-height: 1.2; font-weight: 700">The problem</h2><span style="flex: 1; border-top: 1px solid #b9b1a3"></span></div>
+<p style="margin: 0; max-width: 820px; font-size: 19px; line-height: 1.55">The chair stays up only if something is holding it far enough downhill of its center of mass. Stair edges are 331 mm apart along the slope, but going forward the tracks reach just 190 mm past the center of mass. So between one step and the next, it falls backward.</p></section>
+<section style="margin-top: 48px"><div id="fix" style="display: flex; align-items: center; gap: 16px; margin: 0 0 18px"><h2 style="margin: 0; font-size: 31px; line-height: 1.2; font-weight: 700">The fix</h2><span style="flex: 1; border-top: 1px solid #b9b1a3"></span></div>
+<p style="margin: 0; max-width: 820px; font-size: 19px; line-height: 1.55">Go up rear first and let the flippers trail behind like a kickstand. That stretches the support to 461 mm. In simulation, the chair climbs all seven steps in about 40 seconds with a 100 kg rider, and the seat stays within 1.4° of level during the climb.</p></section>
+<div style="margin-top: 28px"><figure style="margin: 0"><img src="assets/wheelchair-flippers.png" alt="Left: chair pitch over time with flippers working and stowed. Right: support length for three setups, against the 331 mm needed" style="display: block; box-sizing: border-box; width: 100%; aspect-ratio: 2.64; object-fit: cover; border: 1px solid #cbbfa9; border-radius: 12px"><figcaption style="margin-top: 8px; font-size: 17px; line-height: 1.4; color: #5f5a52">With the flippers folded away, the same chair on the same stairs tips over.</figcaption></figure>
+</div>
+<section style="margin-top: 48px"><div id="did" style="display: flex; align-items: center; gap: 16px; margin: 0 0 18px"><h2 style="margin: 0; font-size: 31px; line-height: 1.2; font-weight: 700">What I did</h2><span style="flex: 1; border-top: 1px solid #b9b1a3"></span></div>
+<p style="margin: 0; max-width: 820px; font-size: 19px; line-height: 1.55"></p><div style="max-width: 820px; font-size: 19px; line-height: 1.5"><ul style="margin: 8px 0 0; padding-left: 22px"><li style="margin-top: 5px">Modeled the <strong>full assembly in SolidWorks</strong></li><li style="margin-top: 5px">Wrote a script that pulls the mass, center of mass and inertia of every part <strong>out of SolidWorks and into the simulation</strong></li><li style="margin-top: 5px">Built the <strong>MuJoCo model and the controllers</strong> for the tracks, the flippers and the self-leveling seat</li><li style="margin-top: 5px">Ran <strong>18 scenarios</strong>, changing one thing at a time: rider weight, grip, motor limits, wet stairs</li></ul></div></section>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 24px; margin-top: 28px"><figure style="margin: 0"><img src="assets/wheelchair-cad.jpg" alt="SolidWorks model of the full wheelchair" style="display: block; box-sizing: border-box; width: 100%; aspect-ratio: 1.6; object-fit: cover; border: 1px solid #cbbfa9; border-radius: 12px"><figcaption style="margin-top: 8px; font-size: 17px; line-height: 1.4; color: #5f5a52">The full SolidWorks assembly.</figcaption></figure>
+<figure style="margin: 0"><img loading="lazy" src="assets/wheelchair-stages.jpg" alt="Four stages of the climb: mount, climb, crest and landing" style="display: block; box-sizing: border-box; width: 100%; aspect-ratio: 1.6; object-fit: cover; border: 1px solid #cbbfa9; border-radius: 12px"><figcaption style="margin-top: 8px; font-size: 17px; line-height: 1.4; color: #5f5a52">The four stages of the climb.</figcaption></figure>
+</div>
+<section style="margin-top: 48px"><div id="it" style="display: flex; align-items: center; gap: 16px; margin: 0 0 18px"><h2 style="margin: 0; font-size: 31px; line-height: 1.2; font-weight: 700">How we checked it</h2><span style="flex: 1; border-top: 1px solid #b9b1a3"></span></div>
+<p style="margin: 0; max-width: 820px; font-size: 19px; line-height: 1.55">The team worked out the tipping point by hand, separately from the simulation. The two agree within 5 mm in all three setups.</p></section>
+<section style="margin-top: 48px"><div id="wrong" style="display: flex; align-items: center; gap: 16px; margin: 0 0 18px"><h2 style="margin: 0; font-size: 31px; line-height: 1.2; font-weight: 700">What went wrong</h2><span style="flex: 1; border-top: 1px solid #b9b1a3"></span></div>
+<p style="margin: 0; max-width: 820px; font-size: 19px; line-height: 1.55"></p><div style="max-width: 820px; font-size: 19px; line-height: 1.5"><ul style="margin: 8px 0 0; padding-left: 22px"><li style="margin-top: 5px">Stair edges got stuck between the track rollers, so I moved the rollers from 50 mm apart to <strong>20 mm</strong>.</li><li style="margin-top: 5px">Three scenarios passed with my estimated weights, then went unstable with the real ones from CAD. I count those as <strong>no safety margin</strong>, not as passes.</li></ul></div></section>
+<section style="margin-top: 48px"><div id="next" style="display: flex; align-items: center; gap: 16px; margin: 0 0 18px"><h2 style="margin: 0; font-size: 31px; line-height: 1.2; font-weight: 700">What I would fix next</h2><span style="flex: 1; border-top: 1px solid #b9b1a3"></span></div>
+<p style="margin: 0; max-width: 820px; font-size: 19px; line-height: 1.55"></p><div style="max-width: 820px; font-size: 19px; line-height: 1.5"><ul style="margin: 8px 0 0; padding-left: 22px"><li style="margin-top: 5px"><strong>Grip.</strong> It fails on wet stairs, worn stairs, or with a smooth belt.</li><li style="margin-top: 5px"><strong>The top step.</strong> The chair still drops a little as it lands, which asks for more force than the seat actuator can give.</li></ul></div></section>
+<p style="margin: 44px 0 0; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px; font-size: 19px"><a href="https://github.com/bmcal2005/g21-stair-climbing-wheelchair" style="text-decoration: underline; text-decoration-color: #b9b1a3; text-decoration-thickness: 1px; text-underline-offset: 4px; padding: 10px 0">Code and full results on GitHub</a><a href="technical.html" style="text-decoration: underline; text-decoration-color: #b9b1a3; text-decoration-thickness: 1px; text-underline-offset: 4px; padding: 10px 0">All projects</a></p>
+</div>
+</main>
+</div>
+</body>
+</html>

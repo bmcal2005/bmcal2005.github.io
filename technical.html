@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Technical · Bhavya Mamnani</title>
+<meta name="description" content="Coursework, research and personal projects by Bhavya Mamnani.">
+<meta property="og:title" content="Technical · Bhavya Mamnani">
+<meta property="og:description" content="Coursework, research and personal projects by Bhavya Mamnani.">
+<meta property="og:type" content="website">
+<style>
+body{margin:0;background:#f5f2eb}
+a{color:#1f1d1a;text-decoration:none}a:hover{color:#000}
+.paper{background-image:url(assets/paper.png);background-size:320px}
+.tile{position:relative;transition:transform .22s ease}
+.tile img{transition:filter .22s}
+.tile figcaption{position:absolute;left:0;right:0;top:calc(100% - 12px);background:#fdfcf8;border-radius:0 0 12px 12px;padding:14px 18px 16px;opacity:0;visibility:hidden;transition:opacity .22s}
+@media (hover:hover){.tile:hover,.tile:focus-within{transform:scale(1.07);z-index:5;box-shadow:0 0 0 3000px rgba(25,20,12,.42);border-radius:12px}
+.tile:hover figcaption,.tile:focus-within figcaption{opacity:1;visibility:visible}
+.tile:hover img,.tile:focus-within img{border-radius:12px 12px 0 0 !important}}
+@media (hover:none){.tile{height:auto !important}.tile figcaption{position:static;opacity:1;visibility:visible;background:none;padding:8px 2px 4px}.stack{height:auto !important;display:flex !important;flex-direction:column}}
+@media (prefers-reduced-motion:reduce){.tile,.tile img,.tile figcaption{transition:none}}
+.card{transition:box-shadow .2s,border-color .2s}
+.card:hover{box-shadow:0 6px 18px rgba(60,48,28,.13);border-color:#9c917d !important}
+.card:hover h2{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+</style>
+</head>
+<body>
+<div class="paper" style="background-color: #f5f2eb; min-height: 100vh; box-sizing: border-box; color: #1f1d1a; font-family: 'Times New Roman', Times, serif; font-size: 18px; line-height: 1.45; padding: 24px clamp(18px, 2.4vw, 44px) 64px">
+<header style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0 32px; padding-bottom: 8px; border-bottom: 4px double #1f1d1a; font-size: 21px">
+<a href="./" style="padding: 8px 0 3px"><strong>Bhavya Mamnani</strong> <span style="color: #5f5a52">· Hardware Engineer, Autonomy &amp; Physical AI</span></a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 32px">
+<a href="technical.html" aria-current="page" style="padding: 8px 0 3px; border-bottom: 1px solid #1f1d1a">Technical</a>
+<a href="experience.html" style="padding: 8px 0 3px; color: #5f5a52; border-bottom: 1px solid transparent">Experience</a>
+<a href="resume.html" style="padding: 8px 0 3px; color: #5f5a52; border-bottom: 1px solid transparent">Resume</a>
+<a href="footage.html" style="padding: 8px 0 3px; color: #5f5a52; border-bottom: 1px solid transparent">Footage</a>
+<a href="notes.html" style="padding: 8px 0 3px; color: #5f5a52; border-bottom: 1px solid transparent">Notes</a>
+<span style="color: #5f5a52">2 / 6</span>
+</nav>
+</header>
+<main>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, max(300px, 30%)), 1fr)); gap: 24px; margin-top: 40px">
+<a href="wheelchair.html" class="card" style="display: block; box-sizing: border-box; border: 1px solid #cbbfa9; border-radius: 12px; overflow: hidden">
+<img src="assets/chair.webp" alt="" style="display: block; width: 100%; aspect-ratio: 1.65; object-fit: cover; border-bottom: 1px solid #cbbfa9">
+<div style="padding: 16px 20px 22px">
+<h2 style="margin: 0; font-size: 24px; line-height: 1.25; font-weight: 700">Stair-Climbing Wheelchair</h2>
+<p style="margin: 4px 0 0; font-size: 16.5px; color: #5f5a52">ME139, Fall 2026</p>
+<p style="margin: 6px 0 0; font-size: 19px; line-height: 1.5">A tracked wheelchair with flippers and a self-leveling seat. In a physics simulation built from our SolidWorks assembly, it climbs seven steps rear first and keeps the seat within 1.4° of level.</p>
+</div>
+</a>
+<a href="occupant-cell.html" class="card" style="display: block; box-sizing: border-box; border: 1px solid #cbbfa9; border-radius: 12px; overflow: hidden">
+<img src="assets/cell.jpg" alt="" style="display: block; width: 100%; aspect-ratio: 1.65; object-fit: cover; border-bottom: 1px solid #cbbfa9">
+<div style="padding: 16px 20px 22px">
+<h2 style="margin: 0; font-size: 24px; line-height: 1.25; font-weight: 700">Gen XI Occupant Cell</h2>
+<p style="margin: 4px 0 0; font-size: 16.5px; color: #5f5a52">CalSol, 2024 to 2025</p>
+<p style="margin: 6px 0 0; font-size: 19px; line-height: 1.5">I led five engineers redesigning the carbon fiber cell that protects the driver of Berkeley&#39;s solar car. Safety factors were as low as 0.4 in the old one, so we set a 1.4 minimum.</p>
+</div>
+</a>
+<a href="https://github.com/bmcal2005/pi-talk" class="card" style="display: block; box-sizing: border-box; border: 1px solid #cbbfa9; border-radius: 12px; overflow: hidden">
+<img src="assets/pitalk.jpg" alt="" style="display: block; width: 100%; aspect-ratio: 1.65; object-fit: cover; border-bottom: 1px solid #cbbfa9">
+<div style="padding: 16px 20px 22px">
+<h2 style="margin: 0; font-size: 24px; line-height: 1.25; font-weight: 700">Pi-Talk</h2>
+<p style="margin: 4px 0 0; font-size: 16.5px; color: #5f5a52">Personal project, 2026</p>
+<p style="margin: 6px 0 0; font-size: 19px; line-height: 1.5">A voice assistant I built from scratch, from the SolidWorks shell to the electronics. It listens for its wake word on the Raspberry Pi itself, and I trained a custom wake word model for it.</p>
+</div>
+</a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, max(250px, 22.5%)), 1fr)); gap: 24px; margin-top: 24px">
+<a href="https://github.com/bmcal2005/pacman-idm" class="card" style="display: block; box-sizing: border-box; border: 1px solid #cbbfa9; border-radius: 12px; overflow: hidden">
+<img src="assets/idm.webp" alt="" style="display: block; width: 100%; aspect-ratio: 1.65; object-fit: cover; border-bottom: 1px solid #cbbfa9">
+<div style="padding: 16px 18px 22px">
+<h2 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 700">Inverse Dynamics Model</h2>
+<p style="margin: 4px 0 0; font-size: 16.5px; color: #5f5a52">Personal project, 2026</p>
+<p style="margin: 6px 0 0; font-size: 18px; line-height: 1.5">I rebuilt the model from OpenAI&#39;s VPT paper. It watches Ms. Pac-Man and predicts the joystick move, right 86% of the time, though most diagonals can&#39;t be seen on screen.</p>
+</div>
+</a>
+<a href="https://www.cambridge.org/core/services/aop-cambridge-core/content/view/D6831A3DEC14FAC4FEFBE172A8C5FD0D/S2752945224000086a.pdf/valorization_and_biorefinery_of_local_agricultural_and_textile_wastes_through_mycelium_composites_for_structural_applications.pdf" class="card" style="display: block; box-sizing: border-box; border: 1px solid #cbbfa9; border-radius: 12px; overflow: hidden">
+<img loading="lazy" src="assets/davis.jpg" alt="" style="display: block; width: 100%; aspect-ratio: 1.65; object-fit: cover; border-bottom: 1px solid #cbbfa9">
+<div style="padding: 16px 18px 22px">
+<h2 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 700">Mycelium Turbine Blades</h2>
+<p style="margin: 4px 0 0; font-size: 16.5px; color: #5f5a52">UC Davis ACRES, Summer 2023</p>
+<p style="margin: 6px 0 0; font-size: 18px; line-height: 1.5">I helped a team of six prototype wind turbine blades from mushroom-based composites. The research was published by Cambridge.</p>
+</div>
+</a>
+<a href="https://drive.google.com/file/d/1AaI-mzKsbsx_XjGtXbdEo6zpiK_7J69b/view?usp=sharing" class="card" style="display: block; box-sizing: border-box; border: 1px solid #cbbfa9; border-radius: 12px; overflow: hidden">
+<img loading="lazy" src="assets/hopper.jpg" alt="" style="display: block; width: 100%; aspect-ratio: 1.65; object-fit: cover; border-bottom: 1px solid #cbbfa9">
+<div style="padding: 16px 18px 22px">
+<h2 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 700">Lunar Hopper</h2>
+<p style="margin: 4px 0 0; font-size: 16.5px; color: #5f5a52">Space Technologies at Cal, 2024 to 2025</p>
+<p style="margin: 6px 0 0; font-size: 18px; line-height: 1.5">I led the test rig for a jumping moon robot. The carbon fiber rods that power the jump can only compress about 40% before they risk breaking.</p>
+</div>
+</a>
+<a href="https://docs.google.com/document/d/1XLY_9vgoszg9rocjaU3BPsBIiSkMybs4NrwWBf_KhIA/edit?usp=sharing" class="card" style="display: block; box-sizing: border-box; border: 1px solid #cbbfa9; border-radius: 12px; overflow: hidden">
+<img loading="lazy" src="assets/h2.jpg" alt="" style="display: block; width: 100%; aspect-ratio: 1.65; object-fit: cover; border-bottom: 1px solid #cbbfa9">
+<div style="padding: 16px 18px 22px">
+<h2 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 700">Hydrogen Grand Prix Car</h2>
+<p style="margin: 4px 0 0; font-size: 16.5px; color: #5f5a52">Team captain, 2022 to 2024</p>
+<p style="margin: 6px 0 0; font-size: 18px; line-height: 1.5">I captained the team that built a hydrogen fueled race car, and worked on the electronics and construction.</p>
+</div>
+</a>
+<a href="https://drive.google.com/file/d/1mtE9AHUEJUt_u9bNMVWOOeH5suvHN14s/view?usp=sharing" class="card" style="display: block; box-sizing: border-box; border: 1px solid #cbbfa9; border-radius: 12px; overflow: hidden">
+<img loading="lazy" src="assets/armor.jpg" alt="" style="display: block; width: 100%; aspect-ratio: 1.65; object-fit: cover; border-bottom: 1px solid #cbbfa9">
+<div style="padding: 16px 18px 22px">
+<h2 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 700">Composite Armor</h2>
+<p style="margin: 4px 0 0; font-size: 16.5px; color: #5f5a52">ME127, 2026</p>
+<p style="margin: 6px 0 0; font-size: 18px; line-height: 1.5">Impact simulations up to 110 m/s, testing composites as a replacement for aluminum 6061 and steel in combat robots.</p>
+</div>
+</a>
+<a href="https://github.com/bmcal2005/me40desuperheater" class="card" style="display: block; box-sizing: border-box; border: 1px solid #cbbfa9; border-radius: 12px; overflow: hidden">
+<img loading="lazy" src="assets/cascade.webp" alt="" style="display: block; width: 100%; aspect-ratio: 1.65; object-fit: cover; border-bottom: 1px solid #cbbfa9">
+<div style="padding: 16px 18px 22px">
+<h2 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 700">CO₂ and Ammonia Freezer</h2>
+<p style="margin: 4px 0 0; font-size: 16.5px; color: #5f5a52">ME40, Fall 2026</p>
+<p style="margin: 6px 0 0; font-size: 18px; line-height: 1.5">A model of a 100 kW industrial freezer. Reusing its waste heat makes 60 °C wash water and saves about 4,700 therms of gas a year.</p>
+</div>
+</a>
+<a href="https://github.com/bmcal2005/E178-FinalProjectGroup" class="card" style="display: block; box-sizing: border-box; border: 1px solid #cbbfa9; border-radius: 12px; overflow: hidden">
+<img loading="lazy" src="assets/fire.webp" alt="" style="display: block; width: 100%; aspect-ratio: 1.65; object-fit: cover; border-bottom: 1px solid #cbbfa9">
+<div style="padding: 16px 18px 22px">
+<h2 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 700">Predicting Wildfire Starts</h2>
+<p style="margin: 4px 0 0; font-size: 16.5px; color: #5f5a52">E178, Fall 2026</p>
+<p style="margin: 6px 0 0; font-size: 18px; line-height: 1.5">We tested whether daily weather predicts California fire starts better than the month alone. A random forest did, by a small margin.</p>
+</div>
+</a>
+<a href="https://github.com/bmcal2005/rl-racetrack" class="card" style="display: block; box-sizing: border-box; border: 1px solid #cbbfa9; border-radius: 12px; overflow: hidden">
+<img loading="lazy" src="assets/race-car.webp" alt="" style="display: block; width: 100%; aspect-ratio: 1.65; object-fit: cover; border-bottom: 1px solid #cbbfa9">
+<div style="padding: 16px 18px 22px">
+<h2 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 700">Self-Taught Race Car</h2>
+<p style="margin: 4px 0 0; font-size: 16.5px; color: #5f5a52">Personal project, 2026</p>
+<p style="margin: 6px 0 0; font-size: 18px; line-height: 1.5">A reinforcement learning agent that teaches itself to drive a track. It now finishes 100 out of 100 runs, even though 10% of its controls failed in training.</p>
+</div>
+</a>
+<a href="https://github.com/bmcal2005/me104-dynamics-sims" class="card" style="display: block; box-sizing: border-box; border: 1px solid #cbbfa9; border-radius: 12px; overflow: hidden">
+<img loading="lazy" src="assets/pend.webp" alt="" style="display: block; width: 100%; aspect-ratio: 1.65; object-fit: cover; border-bottom: 1px solid #cbbfa9">
+<div style="padding: 16px 18px 22px">
+<h2 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 700">Dynamics Simulations</h2>
+<p style="margin: 4px 0 0; font-size: 16.5px; color: #5f5a52">ME104, Fall 2026</p>
+<p style="margin: 6px 0 0; font-size: 18px; line-height: 1.5">15 Python simulations of lecture and homework problems. Each one checks itself against the physics, like energy staying constant.</p>
+</div>
+</a>
+<a href="https://www.youtube.com/watch?v=C-MoekojFSA" class="card" style="display: block; box-sizing: border-box; border: 1px solid #cbbfa9; border-radius: 12px; overflow: hidden">
+<img loading="lazy" src="assets/jet.jpg" alt="" style="display: block; width: 100%; aspect-ratio: 1.65; object-fit: cover; border-bottom: 1px solid #cbbfa9">
+<div style="padding: 16px 18px 22px">
+<h2 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 700">Saab JAS 39 Gripen</h2>
+<p style="margin: 4px 0 0; font-size: 16.5px; color: #5f5a52">Personal project, 2025</p>
+<p style="margin: 6px 0 0; font-size: 18px; line-height: 1.5">A detailed SolidWorks model of the fighter jet, with a linear static FEA of lift on the wings.</p>
+</div>
+</a>
+<a href="https://drive.google.com/file/d/1xIaKvltq2axn7u5EkEYrY-Z6y-OBvauR/view?usp=sharing" class="card" style="display: block; box-sizing: border-box; border: 1px solid #cbbfa9; border-radius: 12px; overflow: hidden">
+<img loading="lazy" src="assets/wind.jpg" alt="" style="display: block; width: 100%; aspect-ratio: 1.65; object-fit: cover; border-bottom: 1px solid #cbbfa9">
+<div style="padding: 16px 18px 22px">
+<h2 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 700">Wind Turbine Blade and Tower</h2>
+<p style="margin: 4px 0 0; font-size: 16.5px; color: #5f5a52">ENGIN 26, 2025</p>
+<p style="margin: 6px 0 0; font-size: 18px; line-height: 1.5">A 3D printed PLA blade, shaped through simulation and testing for the most power with the least bending.</p>
+</div>
+</a>
+<a href="https://drive.google.com/file/d/18g-RJr7dawmVtAkXSUK9I5jeQcOCzHgZ/view?usp=sharing" class="card" style="display: block; box-sizing: border-box; border: 1px solid #cbbfa9; border-radius: 12px; overflow: hidden">
+<img loading="lazy" src="assets/phone.jpg" alt="" style="display: block; width: 100%; aspect-ratio: 1.65; object-fit: cover; border-bottom: 1px solid #cbbfa9">
+<div style="padding: 16px 18px 22px">
+<h2 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 700">Night Phone Holder</h2>
+<p style="margin: 4px 0 0; font-size: 16.5px; color: #5f5a52">ENGIN 29, 2025</p>
+<p style="margin: 6px 0 0; font-size: 18px; line-height: 1.5">A rotating phone clamp with ball and socket joints, printed in resin and drawn with full GD&amp;T.</p>
+</div>
+</a>
+</div>
+
+</main>
+</div>
+</body>
+</html>
